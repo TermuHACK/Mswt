@@ -1,0 +1,3 @@
+psutil
+discord.py
+python-telegram-bot==20.*
